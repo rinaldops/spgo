@@ -3,6 +3,11 @@ layout: page
 title: Authentication
 ---
 
+> Implementation reference for this checkout, not a guarantee of tenant support.
+> Confirm the authentication policy before connecting; never disable TLS or
+> store credentials in versioned configuration. See the [project README](../../README.md).
+
+
 SPGo supports the following authentication schemes.
 
 * [ADFS](/spgo/authentication/adfs-authentication)

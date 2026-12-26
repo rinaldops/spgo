@@ -1,19 +1,19 @@
----
+﻿---
 layout: page
 title: Working with SubSites
 ---
 
 When building sites for SharePoint, it is common to have multiple sites below the Root Site Collection which integrate with the root site. These sites often share branding and code elements and behave as a single site collection.
 
-The `subSites` node in the `spgo.json` config file lets SPGo be aware of which subsites you want to work with.
+The `subSites` node in the `SPGo.json` config file lets SPGo be aware of which subsites you want to work with.
 
 ## Configuring SubSites
 
-Working with subsites requires a single root node be added to your `spgo.json` config file.
+Working with subsites requires a single root node be added to your `SPGo.json` config file.
 
 ### Configuration Element
 
-The `subsite` node is a root element in the `spgo.json` file. It supports an array of SubSite objects, each of which has a required `sharePointSiteUrl` property and an optional array of `remoteFolders`. There is an example of a full `spgo.json` config file at the bottom of the [SPGo.json configuration options](/spgo/general/config-options#example) page.
+The `subsite` node is a root element in the `SPGo.json` file. It supports an array of SubSite objects, each of which has a required `sharePointSiteUrl` property and an optional array of `remoteFolders`. There is an example of a full `SPGo.json` config file at the bottom of the [SPGo.json configuration options](/spgo/general/config-options#example) page.
 
 This example below shows how to map a single SubSite. See here
 

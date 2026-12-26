@@ -1,4 +1,4 @@
----
+﻿---
 layout: project
 title: SPGo Home
 header: "SPGo: A Lightweight, Open Source, SharePoint IDE for Visual Studio Code"
@@ -67,6 +67,7 @@ SPGo allows you and your team to develop SharePoint web solutions from your loca
 
 ### Development
 
+* [Purpose and safety notes of this fork](../README.md#notes-on-this-fork)
 * [Building SPGo locally](/spgo/development/build-locally)
 * [View the Changelog](https://github.com/chrishasz/spgo/blob/master/CHANGELOG.md){:target="_blank"}
 

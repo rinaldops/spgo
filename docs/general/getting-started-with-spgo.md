@@ -1,4 +1,4 @@
----
+﻿---
 layout: page
 title: Getting Started with SPGo
 ---
@@ -30,9 +30,9 @@ This is in alignment with how most enterprise software is built, but can be at o
 
 To get started using SPGo, you must first create a folder on your local PC to hold your custom files and folders for this project.
 
-Once you have created a local folder, open this folder in Visual Studio Code and press `Ctrl+Shift+p` (Windows) `Cmd+Shift+p` (Mac) or open the Command Pallet and type `>SPGo: Configure Workspace` to bring up the SPGo Configuration Wizard. Upon successful configuration, a new file will be created in the root of your project folder called `spgo.json` and customizations within the `sourceDirectory` will be published to SharePoint.
+Once you have created a local folder, open this folder in Visual Studio Code and press `Ctrl+Shift+p` (Windows) `Cmd+Shift+p` (Mac) or open the Command Pallet and type `>SPGo: Configure Workspace` to bring up the SPGo Configuration Wizard. Upon successful configuration, a new file will be created in the root of your project folder called `SPGo.json` and customizations within the `sourceDirectory` will be published to SharePoint.
 
-Example default `spgo.json` file:
+Example default `SPGo.json` file:
 
 ```json
 {
@@ -55,9 +55,9 @@ As you create files and folders inside your `src` directory, they will be synchr
 
 To work with a SharePoint site where custom files and content has been deployed, you will want to first synchronize all existing custom files (html, css, JavaScript, etc.) to your local workspace. This can be done a folder at a time using the `SPGo> Retrieve folder` command, or multiple folders using the `SPGo> Retrieve Folder` command.
 
-To use the `SPGo: Retrieve Folder` command, you must also specify an array of remote folders with the property name `remoteFolders`, inside your `spgo.json` configuration file which is located at the root of your local workspace.
+To use the `SPGo: Retrieve Folder` command, you must also specify an array of remote folders with the property name `remoteFolders`, inside your `SPGo.json` configuration file which is located at the root of your local workspace.
 
-Example `spgo.json` file which will retrieve all files and folders from the SiteAssets folder, all files directly under the `/_catalogs/wp/` folder and all pages with the file extension `.master` under the `/_catalogs/masterpage/` folder:
+Example `SPGo.json` file which will retrieve all files and folders from the SiteAssets folder, all files directly under the `/_catalogs/wp/` folder and all pages with the file extension `.master` under the `/_catalogs/masterpage/` folder:
 
 ```json
 {

@@ -3,81 +3,29 @@ layout: page
 title: Build SPGo Locally
 ---
 
-Building and running SPGo locally requires that you configure your host for VSCode plugin development. You will need the following tools installed:
+# Build the current checkout
 
-* [Node.js](https://nodejs.org/en/download/)
-* [NPM](https://www.npmjs.com/get-npm)
+Run from the repository root with Node.js/npm and VS Code available:
 
-## Building and installing SPGo locally
-
-1. globally install the vsce tools: `sudo npm install -g vsce`
-2. get latest from master branch:
-    * `git clone https://github.com/chrishasz/spgo`
-3. get packages: `npm install`
-4. Build and install package manually:
-    * `vsce package`
-    * `code --install-extension <package>.vsix`
-    where `<package>` is the name of the package generated in the step above.
-
-## Building and installing SPGo locally from a specific branch
-
-1. globally install the vsce tools: `sudo npm install -g vsce`
-2. get latest from master branch:
-    * `git clone https://github.com/chrishasz/spgo`
-    * `git checkout <branch>`
-    * `git pull`
-3. get packages: `npm install`
-4. Build and install package manually:
-    * `vsce package`
-    * `code --install-extension <package>.vsix`
-    where `<package>` is the name of the package generated in the step above.
-
-## Building SPGo with Visual Studio Code
-
-VSCode uses a combination of `launch.json` and `tasks.json` to enable f5 / debugging support for extensions. these files live in the project root, underneath a folder called `.vscode`. You may need to create this folder manually if it does not already exist. For more on VSCode's task system, check out the [documentation](https://code.visualstudio.com/docs/editor/tasks).
-
-The files below work with the `package.json` file which is checked into the SPGo project Github.
-
-### launch.json
-
-``` json
-{
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "type": "extensionHost",
-            "request": "launch",
-            "name": "Launch Extension",
-            "runtimeExecutable": "${execPath}",
-            "args": [
-                "--extensionDevelopmentPath=${workspaceFolder}"
-            ],
-            "outFiles": [
-                "${workspaceFolder}/out/**/*.js"
-            ],
-            "preLaunchTask": "npm: compile"
-        },
-    ]
-}
+```powershell
+npm ci
+npm run compile
+npm run webpack
+npm run lint
 ```
 
-### tasks.json
+The scripts above are declared in package.json. compile uses TypeScript;
+webpack creates the development bundle; vscode:prepublish uses production mode.
+The extension entrypoint is dist/src/extension.js. There is no npm test script.
 
-``` json
-{
-    "version": "2.0.0",
-    "tasks": [
-        {
-            "type": "typescript",
-            "tsconfig": "tsconfig.json",
-            "problemMatcher": [
-                "$tsc"
-            ],
-            "group": {
-                "kind": "build",
-                "isDefault": true
-            }
-        }
-    ]
-}
-```
+For VSIX packaging, use an approved VS Code extension packaging tool compatible
+with this checkout, then install the resulting package through VS Code. The
+packaging tool is not declared as a script here. Do not assume an old globally
+installed vsce or an upstream master branch is the local source of truth.
+
+Debug the extension with VS Code's Extension Development Host. Point outFiles
+to dist/**/*.js, matching tsconfig.json, and preLaunchTask to npm: compile.
+
+Installing/running this extension may connect to SharePoint. Confirm the target
+site and keep publishingScope None until an upload is intended. Authentication
+and publishing were not exercised by the documentation review of 2026-09-26.

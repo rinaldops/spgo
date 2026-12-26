@@ -1,4 +1,4 @@
----
+﻿---
 layout: page
 title: Multiple Workspaces
 ---
@@ -18,7 +18,7 @@ When laying out your workspace, each SharePoint Site Collection should be its ow
     |  |  |  |--main.js
     |  |  |  |
     |  |  |  |--main.css
-    |  |--spgo.json
+    |  |--SPGo.json
     |
     --siteCollection2
     |  |
@@ -31,7 +31,7 @@ When laying out your workspace, each SharePoint Site Collection should be its ow
     |  |  |  |--additional.js
     |  |  |  |
     |  |  |  |--main.css
-    |  |--spgo.json
+    |  |--SPGo.json
 ```
 
 ## Commands

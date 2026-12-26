@@ -1,9 +1,9 @@
----
+﻿---
 layout: page
 title: Configuration Options
 ---
 
-Listed below are all `spgo.json` configuration options, with explanations of their use.
+Listed below are all `SPGo.json` configuration options, with explanations of their use.
 
 ## authenticationType [#](#authenticationType){:name="authenticationType"}
 
@@ -135,7 +135,7 @@ You can find more detailed documentation on subSites config [here](/spgo/advance
 }
 ```
 
-## Example Complete spgo.json file [#](#example){:name="example"}
+## Example Complete SPGo.json file [#](#example){:name="example"}
 
 ``` json
 {

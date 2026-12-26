@@ -1,4 +1,4 @@
----
+﻿---
 layout: page
 title: Publish Minor Version
 ---
@@ -16,7 +16,7 @@ Publish a minor version of the current file to SharePoint. This command will per
 - A minor version of the file will be published to the server, including the user-entered publishing message
 - The current file check-out will be preserved
 
-_note: A default publishing message can be set using the `checkInMessage` parameter defined in the `spgo.json` [configuration file](/spgo/general/config-options#checkInMessage)._
+_note: A default publishing message can be set using the `checkInMessage` parameter defined in the `SPGo.json` [configuration file](/spgo/general/config-options#checkInMessage)._
 
 ### Advanced Usage
 

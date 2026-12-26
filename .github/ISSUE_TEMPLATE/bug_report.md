@@ -1,4 +1,4 @@
----
+﻿---
 name: Bug report
 about: Create a report to help us improve SPGo
 title: ''
@@ -18,7 +18,7 @@ assignees: chrishasz
 
 * **If the current behavior is a bug, please**
   
-  * Your `spgo.json` file (You may replace corporate PII with "xxx")
+  * Your `SPGo.json` file (You may replace corporate PII with "xxx")
   * Steps to reproduce
 
 * **What is the expected behavior?**

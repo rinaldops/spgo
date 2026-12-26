@@ -1,15 +1,17 @@
----
+﻿---
 layout: page
-title: Handling Processed Files
+title: Advanced publishing scenarios
 ---
 
-_note: this documentation is currently in the process of being updated._
+This page collects a few common patterns for publishing files that are **not** in the default `src` directory (for example, bundled/minified outputs).
 
-## Scenario 1: Publishing Bundled Files
+It documents supported configuration options (`publishWorkspaceOptions`) and does not run any publishing itself.
 
-These files are often found in a separate folder outside of the /src directory in your workspace (e.g. /dist).
+## Scenario 1: Publishing bundled outputs
 
-## Scenario 2: Publishing Specific Files
+These files are often found in a separate folder outside of the default `src` directory (for example, `dist/`).
+
+## Scenario 2: Publishing a specific subset
 
 By default, the [publishWorkspace command](/spgo/commands/publish-workspace) will publish all files in the `src` directory. There are times where you may want to only publish a specific subset of files, or you may want to publish to a different folder than you have mapped in your local `src` directory.
 

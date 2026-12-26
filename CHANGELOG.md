@@ -1,4 +1,4 @@
-# Changelog
+﻿# Changelog
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
@@ -44,7 +44,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 - the [Populate Workspace](https://www.chrishasz.com/spgo/commands/populate-workspace) command now accepts individual files as parameters.
 ### Changed
-- Performance Enhancement: `spgo.json` configuration files are now cached by workspace folder. No need to reload from disk every time.
+- Performance Enhancement: `SPGo.json` configuration files are now cached by workspace folder. No need to reload from disk every time.
 - To resolve [this issue](https://github.com/chrishasz/spgo/issues/71), I have adopted the `context.workspaceState` object for storing credential data locally (and still securely).
 
 ## 1.6.0 - 2020-01-25
@@ -127,7 +127,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## 1.3.3 - 2018-10-30
 ### Added
-- Running any SPGo-based command will now activate SPGo, or prompt you to configure a local workspace if no `spgo.json` config file is present. Great UX enhancement idea via email request.
+- Running any SPGo-based command will now activate SPGo, or prompt you to configure a local workspace if no `SPGo.json` config file is present. Great UX enhancement idea via email request.
 ### Fixed
 - [This Issue](https://github.com/chrishasz/spgo/issues/64) where SPGo *did not* consistently apply the correct auth headers for NTLM + www Auth, which *did* consistently annoying users.
 - [This Other Issue](https://github.com/chrishasz/spgo/issues/63) where SPGo was unable to download files outside of folders. Really I didn't do much outside of type "npm update", as the heavy lifting was done by [@koltyakov](https://github.com/koltyakov). THANKS!

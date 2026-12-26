@@ -1,7 +1,12 @@
----
+﻿---
 layout: page
 title: Addin-only Authentication
 ---
+
+> Implementation reference for this checkout, not a guarantee of tenant support.
+> Confirm the authentication policy before connecting; never disable TLS or
+> store credentials in versioned configuration. See the [project README](../../README.md).
+
 
 Addin-only authentication works by registering SPGo as an authenticated Addin that is allowed to make changes to your SharePoint site. This is a common workaround for accessing a SharePont site which has been secured with 2FA. that does not yet support Multi-Factor authentication.
 
@@ -9,7 +14,7 @@ When prompted for credentials, you will need to provide the `clientId`, `clientS
 
 ## Additional Configuration
 
-To specify Addin-only authentication, set the `authenticationType` property to `AddinOnly` in your `spgo.json` file, or by selecting the "Addin-only" option when configuring your local environment with the `SPGO> Configure Workspace` command.
+To specify Addin-only authentication, set the `authenticationType` property to `AddinOnly` in your `SPGo.json` file, or by selecting the "Addin-only" option when configuring your local environment with the `SPGO> Configure Workspace` command.
 
 ## Registering SPGo as an Addin on your SharePoint Site
 

@@ -15,3 +15,20 @@ dist
 #Documentation
 docs/_site
 docs/Gemfile.lock
+
+#Temporary and internal files: never published, only the generic code is
+tmp
+temp
+logs
+*.log
+interno
+privado
+prompts
+licoes-aprendidas
+capturas
+snapshots
+historico-git
+*.bundle
+*.bak
+.env
+.env.*

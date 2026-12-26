@@ -1,4 +1,24 @@
-# SPGo for Visual Studio Code
+﻿# SPGo for Visual Studio Code
+
+## Notes on this fork
+This repository contains a **SharePoint extension for VS Code**, not SAP GUI
+or browser automation. `package.json` declares version 1.8.0, VS Code ^1.56.0
+and entrypoint `dist/src/extension.js`. Commands are registered in
+`src/extension.ts`; configuration is read from `SPGo.json` (see also `src/constants.ts`).
+
+The activation event is `workspaceContains:SPGo.json`; preserve this casing for
+case-sensitive filesystems. This is an inherited SharePoint extension, not SAP
+GUI/Fiori automation. Documentation pages under `docs/` use Jekyll front matter.
+
+From the repository root, install the locked dependencies with npm ci, then
+run npm run compile, npm run webpack or npm run lint. There is no npm test
+script in this checkout. See [local build](docs/development/build-locally.md).
+
+The inherited documentation describes implemented authentication adapters;
+it does not certify that each method is accepted by a particular tenant today.
+Use publishingScope None while reviewing a workspace: SaveOnly still uploads
+files. Check the target site before retrieve, populate, publish or delete commands;
+these operations can connect to production SharePoint.
 
 SPGo allows you and your team to develop SharePoint web solutions from your local PC using the power of Visual Studio Code. Now you can build SharePoint sites and customizations source-control first with all of the power of a top-tier IDE. Produce cleaner code, deliver faster.
 
@@ -48,7 +68,7 @@ All of the great code authoring and management features of Visual Studio Code, p
 
 ### Configuration and Getting Started
 
-To get started using SPGo, press `Ctrl+Shift+p` (Windows) `Cmd+Shift+p` (Mac) or open the Command Pallet and type `>SPGo: Configure Workspace` to bring up the SPGo Configuration Wizard. Upon successful configuration, a new file will be created in the root of your project folder called `spgo.json`. From there, all files and folders created under the `src` folder in your local workspace will be deployed to their corresponding site-relative path your SharePoint site upon save.
+To get started using SPGo, press `Ctrl+Shift+p` (Windows) `Cmd+Shift+p` (Mac) or open the Command Pallet and type `>SPGo: Configure Workspace` to bring up the SPGo Configuration Wizard. Upon successful configuration, a new file will be created in the root of your project folder called `SPGo.json`. From there, all files and folders created under the `src` folder in your local workspace will be deployed to their corresponding site-relative path your SharePoint site upon save.
 
 ### SPGo.json Configuration Files
 
@@ -93,7 +113,7 @@ When you specify an array of remote folders in a node called `remoteFolders`, SP
 
 ### Use
 
-SPGo will automatically launch when you run the Configure Workspace command `>SPGo: Configure workspace` or any time the SPGO Configuration file `spgo.json` is detected in the root of the current workspace.
+SPGo will automatically launch when you run the Configure Workspace command `>SPGo: Configure workspace` or any time the SPGO Configuration file `SPGo.json` is detected in the root of the current workspace.
 
 ### Security and Authentication Support
 
