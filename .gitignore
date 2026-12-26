@@ -32,3 +32,20 @@ historico-git
 *.bak
 .env
 .env.*
+
+# Instrucoes de IA e configuracao de ferramentas: contem informacao corporativa
+AGENTS.md
+CLAUDE.md
+AI_CONTEXT.md
+GEMINI.md
+/.github/copilot-instructions.md
+.claude/
+.cursor/
+.mcp.json
+
+# Informacoes internas e dados reais ficam em local/ (nunca no Git)
+local/
+*.xlsx
+*.xlsm
+*.docx
+*.pptx
